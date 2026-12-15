@@ -30,12 +30,29 @@ Với phim nhạc 30 fps, một khung dài xấp xỉ 33,33 ms. Kiểm phần b�
 3. Nếu kết quả kém ở âm cuối rất nhỏ, kiểm mức tín hiệu và nghe trước khi sửa. Nếu nhạc được biên tập, so với bản phối đã khóa thay vì tệp trước biên tập. Kiểm âm trùng mốc **không** chứng minh động tác đúng nốt: xem cặp hình và âm quanh từng điểm chạm.
 4. Theo chuẩn bất kỳ mà kênh phát yêu cầu. Nếu chưa có, có thể thử khoảng −14 LUFS tích hợp và chừa biên đỉnh thật khoảng −2 dBTP với nhạc mạnh. Đo lại sau mã hóa. Không kéo đoạn lặng lên hoặc ép động học chỉ để chạm con số.
 
+## Duyệt không tiết lộ kịch bản
+
+Áp dụng ngay ở vòng thử, sau đó với đúng bản giao. Trong phạm vi được phép, cho một người hoặc agent chưa biết kế hoạch xem bản có tiếng. Nếu agent đã nhận lịch sử có kịch bản, họ không còn là người xem mới. Không gửi tên cảnh gợi ý, bảng nhịp hay đáp án. Lượt đầu phát **cả hình và tiếng ở 1×**, chưa dừng để giải thích. Hỏi theo thứ tự:
+
+1. Bạn thấy ai hoặc vật gì làm gì? Điều gì thay đổi vì hành động đó?
+2. Tại giây nào bạn thấy hình đến sớm, trễ, nhẹ quá hoặc còn chạy sau khi nhạc đã rút? Bạn nghe tiếng gì ở đó?
+3. Đoạn nào bắt đầu lặp, mất điểm nhìn hoặc chỉ còn nhớ hiệu ứng? Nếu bỏ một lần chuyển cảnh thì bỏ lần nào?
+
+Sau khi ghi câu trả lời mới mở bảng nhịp, nghe lại rồi soi khung. Thử hai bản cùng âm lượng, cùng đoạn nhạc, chỉ thay một yếu tố. Đề nghị người duyệt mô tả khác biệt trước khi tiết lộ bản sửa.
+
+| Quan sát | Sửa một nguyên nhân | Thử lại |
+|---|---|---|
+| Âm không trôi, cú chạm vẫn muộn | Tách khung bắt đầu lấy đà khỏi khung va chạm. Dời tư thế, không dịch cả bài. | Nghe và xem lại cả câu ở 1×, so cảm giác trước và sau. |
+| Bám đều kick nhưng hụt bass | Cho khối chính chịu lực trong cả nốt ngân, nhả khi bass dứt; để cú gõ cho chi tiết phụ. | Đối chiếu một chỗ bass vắng và một chỗ bass vào lệch trống. |
+| Chỉ nhớ cú bay hoặc một biểu tượng | Cắt thử hiệu ứng, cho chủ thể tự làm thay đổi không gian; bỏ lần lặp không có hệ quả. | Xem không tiếng rồi xem lại có tiếng. Người mới có kể được hành động và kết quả không? |
+
+Ghi phiên bản, mốc, cách xem và phần bỏ sót vào [phiếu kiểm](../templates/review.md). Xem chuỗi ảnh và nghe riêng **không phải** phát đồng thời. Nếu chỉ mở được một phần, giới hạn kết luận trong phần đó. Ghi rõ tự kiểm hay người đã biết kịch bản kiểm. Không phát được thì để mục đó là “chưa kiểm”. Giải mã đủ và tương quan âm tốt không bảo đảm hình hợp bài.
+
 ## Kiểm hình và chớp sáng
 
 - Xem một lượt không dừng. Tạo bảng hình ở mở, giữa, kết từng cảnh, cộng ba khung trước và sau từng nối. So phiên bản nén với bản chính tại cảnh tối, chi tiết rung, cú máy nhanh và chữ nhỏ.
 - Quét toàn bộ khung giải mã. Đánh dấu vùng gần đen, gần trắng, rất ít tương phản, khung lặp và nơi độ sáng thay đổi đột ngột. Xem lại cả hai phía mỗi mốc: một điểm sáng cố ý trong khoảng nghỉ khác với trình dựng đứng hình. Ghi lý do chấp nhận từng nhóm.
 - Tránh chớp toàn màn hình. Đánh dấu các cặp thay đổi sáng rồi tối, hoặc đỏ bão hòa rồi trở lại, trong cửa sổ trượt một giây. **Không đếm hai chiều của cùng một chớp thành hai chớp.** Cách bảo thủ là loại chuỗi hơn ba chớp trong một giây, kể cả khi chúng nằm hai bên đường cắt. Nếu còn nghi ngờ, bỏ đảo màu, thu vùng sáng hoặc thay bằng chuyển hình liên tục rồi kiểm lại. Soát tự động đơn giản không phải chứng nhận an toàn. Xem [WCAG 2.3.1](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html).
-- Người duyệt độc lập xem trước khi đọc câu chuyện. Hỏi: “Bạn thấy gì thay đổi? Lúc nào không biết nên nhìn đâu? Chi tiết mở có trở lại không?” Yêu cầu mốc giây và mức độ. Nếu khán giả chỉ nhớ hiệu ứng mà bỏ lỡ sự kiện chính, sửa cách dàn cảnh.
 
 ## Nếu phải gửi tệp nhỏ
 

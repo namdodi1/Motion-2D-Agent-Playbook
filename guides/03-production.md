@@ -30,6 +30,16 @@ npx --no-install hyperframes render --help
 
 ## Thử ít nhưng đúng chỗ
 
+Với phim toàn bài, chọn **ba phép thử** trước khi dựng hàng loạt. Giữ đúng nhạc, kích thước và fps đích. Có thể gộp phép thử nếu một đoạn chứng minh được hai việc.
+
+| Đoạn | Điều phải thấy và nghe |
+|---|---|
+| Câu hát thưa | Chủ thể làm một việc rõ ràng; khi bass rút hoặc giọng lấy hơi, chuyển động cũng giảm. |
+| Câu hát dày hoặc điệp khúc trở lại | Thấy vật chịu lực theo bass dù trống vẫn đều; mô-típ cũ đã đổi vai trò. |
+| Điểm chuyển khó nhất | Lực từ cảnh trước đi qua điểm chạm và để lại hệ quả ở cảnh sau. |
+
+Chọn hai đoạn có lời đủ dài để nghe trọn câu và thấy chuyển động trước, sau điểm rơi. Nếu không đủ lời, chọn hai câu nhạc tương phản. Với đoạn ngắn, có thể thử ngay toàn đoạn. Phép thử kỹ thuật 3–5 giây quanh mối nối không thay cho nghe cả câu.
+
 Từ thư mục chứa `stage/`, giả sử điểm biến đổi ở giây 12 và thư mục xuất đã có. Đổi các mốc theo bảng nhịp thật. Dùng các tên tệp mới sau mỗi vòng.
 
 ```text
@@ -39,8 +49,14 @@ npx --no-install hyperframes render ./stage -o pilot-v01.mp4 --start=10 --end=14
 
 1. Kiểm tệp thử thực sự dài 4 giây, có 120 khung và đúng đoạn nhạc. Kiểm giây thứ hai của mẫu so với giây 12 bản gốc, không so với giây thứ hai bản gốc.
 2. Xem ở tốc độ thường, tốc độ nửa, không tiếng, rồi soi từng khung quanh cú đổi. Tâm hình có nhảy? Có khung rỗng? Điểm chạm đến **đúng nốt** hay chỉ bắt đầu nhúc nhích khi nốt đã qua?
-3. Lấy thêm khung tại cảnh tối, cảnh đông, chữ dài nhất và đoạn credit. Thử cùng một đoạn với 1 và 3 worker nếu máy cho phép; đo thời gian thực, bộ nhớ và lỗi. Chỉ tăng nếu đầu ra ổn định và tổng thời gian giảm. Số worker không nói lên số GPU.
+3. Theo [cách duyệt không tiết lộ kịch bản](04-delivery.md), đưa các mẫu có âm cho người duyệt trước khi nói mình muốn họ thấy gì. Ghi mốc vướng, không gợi sẵn đáp án. Kiểm thêm cảnh tối, cảnh đông, chữ dài nhất và credit.
 4. Sửa lỗi gốc rồi thử lại đúng khoảng đó. Lưu đoạn đã duyệt cùng thời gian, phiên bản và tham số. Chỉ sau khi đạt mới xuất dài.
+
+## Đo tốc độ trên cùng một việc
+
+So 1 và 3 worker nếu máy cho phép. Giữ nguyên máy, bản dựng, đoạn khung, tài sản, phông, cách khởi động, fps, độ phân giải và mã hóa. Ghi thời gian từ khi chạy đến khi có tệp, bộ nhớ và lỗi; thử lại nếu có tải nền hoặc lần đầu phải nạp tài sản. Số worker không nói lên số GPU.
+
+Đếm khung, so mối nối và nội dung. Mã băm tệp giống nhau chỉ xác nhận cùng dữ liệu của **hai tệp đã so**. Khác mã có thể do metadata hoặc cách nén. Nếu so khung giải mã, dùng cùng định dạng điểm ảnh và ghi rõ so toàn bộ hay lấy mẫu; đừng suy rộng từ ảnh thu nhỏ. Chỉ tăng worker khi nhanh hơn và hình, âm vẫn đạt. Đo riêng một cảnh nặng trước khi ngoại suy cho cả bài.
 
 ## Xuất toàn bộ và khôi phục
 
@@ -52,9 +68,15 @@ npx --no-install hyperframes render ./stage -o master-v01.mp4 --fps=30 --quality
 
 - Đo riêng thời gian chuẩn bị, chụp khung, mã hóa và tổng thời gian. Có công đoạn chạy chồng lên nhau, không cộng số liệu từng đoạn thành tổng. Khi báo tiến độ ghi rõ `khung đã chụp / tổng khung` và trạng thái ghép, không đổi tỷ lệ chụp thành tỷ lệ hoàn thành toàn việc.
 - Trước lần chạy dài, lưu **gói phục hồi riêng tư được phép** ngoài ổ tạm: tài liệu sản xuất, mã của dự án mới, phiên bản, bảng nhịp, vị trí hợp pháp cùng mã kiểm của tài sản, lệnh kết xuất và các mốc kiểm. Không đóng gói token, cache, hồ sơ trình duyệt hay âm thanh không có quyền sao lưu. Xác minh có thể đọc lại. Kho hướng dẫn này không phải nơi lưu gói.
-- Nếu máy hay ngắt, chọn các đoạn độc lập theo câu nhạc, dùng biên khung nguyên và cùng đồng hồ tổng. So khung đầu/cuối từng đoạn, tổng số khung và dấu thời gian trước khi ghép. Nên ghép hình liên tục rồi trộn **một** bản âm từ gốc để tránh chèn độ trễ mỗi lần mã hóa AAC. Không mặc định CLI có thể nối tiếp một lần render dở.
-- Khi mất kết nối, xác minh tiến trình thật và tệp đã chốt trước khi chạy lại; đừng chạy hai lô trùng. Nếu chỉ còn MP4 và cần bản nhẹ, nén từ master đã kiểm, không cần dựng lại cảnh. Không gọi bản tái dựng từ MP4 là mã nguồn gốc.
+- Nếu chỉ còn MP4 và cần bản nhẹ, nén từ master đã kiểm. Không gọi bản tái dựng từ MP4 là mã nguồn gốc.
 - Muốn biết renderer hay encoder, xem lệnh, log và metadata thật. `software gpu` hoặc `libx264` không phải bằng chứng có phần cứng GPU chuyên dụng.
+
+### Dựng theo cuộn khi máy tạm có thể ngắt
+
+1. Chia ở ranh câu nhạc, dùng khoảng khung nguyên không trùng. Ví dụ ở 30 fps, cuộn `[300, 480)` có 180 khung. Khung cục bộ 0 phải vẽ trạng thái F300 của phim ở 10 giây, không khởi động lại hạt, camera hoặc nhạc từ 0. Kiểm cách công cụ hiểu biên cuối bằng số khung giải mã.
+2. Lưu một hàng cho mỗi cuộn: `ID · [vào, ra) · phiên bản cảnh và đầu vào · thông số xuất · số khung đọc được · SHA-256 tệp · nơi lưu đã mở lại · trạng thái`. Chỉ đánh dấu xong sau khi kiểm. Nếu được phép, lưu cuộn đã đạt cùng bảng này ngoài ổ tạm.
+3. Khi kết nối lại, kiểm tiến trình còn chạy, đối chiếu phiên bản, mã băm và số khung. Dựng lại phần thiếu, lỗi hoặc phụ thuộc vào thay đổi. Nếu sửa tư thế ở biên, kiểm cả cuộn kề; nếu đổi đồng hồ, rà toàn bộ mốc bị ảnh hưởng. Không mặc định có thể tiếp tục một tệp đang ghi dở.
+4. Rà `ra trước = vào sau`, tổng bằng N, cùng thông số và dấu thời gian liên tục. Ghép hình rồi trộn **một lần** từ bản âm đã khóa để tránh độ trễ AAC lặp. Xem qua từng mối nối trên tệp ghép và kiểm lại từ đầu đến cuối. Tổng thời gian các cuộn chạy song song không phải thời gian người nhận chờ.
 
 **Nguồn kỹ thuật:** [Composition của HyperFrames](https://hyperframes.heygen.com/concepts/compositions), [CLI chính thức](https://github.com/heygen-com/hyperframes/blob/main/packages/cli/README.md), [hướng dẫn render](https://github.com/heygen-com/hyperframes/blob/main/docs/guides/rendering.mdx), [GSAP Timeline](https://gsap.com/docs/v3/GSAP/Timeline/). Tài liệu trực tuyến có thể khác phiên bản đang cài.
 

@@ -11,17 +11,25 @@
 
 Ghi credit ngay khi chốt: **[Tên] · [tác giả/đơn vị được yêu cầu] · [nguồn] · [giấy phép + đường dẫn] · [đã làm gì với nhạc]**. Giữ thông báo bản quyền và các điều kiện bổ sung nếu có. Chuẩn bị cả credit đọc được trên hình và bản đầy đủ có liên kết trong phần mô tả khi kênh cho phép.
 
-## 2. Nghe ba lượt, đánh dấu ba loại sự kiện
+## 2. Trước khi chọn hình tượng, xác định mình đang nghe gì
+
+Tách ba lớp trong [phiếu giao việc](../templates/brief.md). Đối chiếu thông tin phát hành, ghi công hoặc tư liệu của tác giả. Lưu nguồn cho từng nhận định; chỗ nào chưa xác minh thì để mở.
+
+1. **Tác phẩm gốc:** ra đời trong bối cảnh nào, có lời hay không? Điều gì có căn cứ từ chính tác phẩm?
+2. **Bản phối đang dùng:** ai viết lời, phối, hát? Nghe đúng phiên bản. Tóm mỗi đoạn bằng lời của mình: ai đang nói, muốn gì, điều gì đổi khi câu ấy trở lại? Đối chiếu ngôn ngữ gốc nếu bản dịch làm thay đổi nghĩa. Với nhạc không lời, ghi câu nhạc nào hỏi, đáp hay ngắt thay vì gán lời.
+3. **Các cách diễn giải:** tách hình ảnh trong MV hoặc video của người hâm mộ khỏi dữ kiện trên. Một hình tượng nổi tiếng của video ra sau chưa chắc có trong lời. Ghi rõ đâu là cách đọc do mình đề xuất.
+
+## 3. Nghe ba lượt, đánh dấu ba loại sự kiện
 
 | Lượt | Nghe gì | Ghi kết quả |
 |---|---|---|
 | Không nhìn dạng sóng | Lúc muốn nín thở, mở rộng, đổi hướng, lắng lại | 4–8 mốc cảm xúc, chưa gán hiệu ứng |
-| Theo câu nhạc | Phách đầu mạnh, nốt lấy đà, chỗ thêm/bớt lớp, ngắt, vào giọng | Mốc theo giây, tempo từng khúc, độ chắc của mốc |
+| Theo câu nhạc | Phách đầu, nốt lấy đà, trống và bass có đi cùng nhau không, chỗ ngắt, vào giọng | Mốc theo giây, tempo từng khúc, độ chắc của mốc |
 | So với hình | Cú chạm, đổi vật liệu, lộ không gian, dư âm | Khung *chạm* và khoảng đón trước, không chỉ khung bắt đầu chuyển động |
 
 Giữ nguyên bản gốc. Tạo bản làm việc PCM nếu cần; tính thời lượng theo số mẫu giải mã trên **mỗi kênh** chia tần số lấy mẫu. Đặt tên và lưu dấu vân tay của nguồn. Đo lại sau khi đổi định dạng, đặc biệt phần đầu có độ trễ mã hóa và phần đuôi nhỏ dần.
 
-## 3. Chuyển giây thành khung mà không tích lũy sai số
+## 4. Chuyển giây thành khung mà không tích lũy sai số
 
 Dùng khung đánh số từ 0, khoảng **[vào, ra)**. Khung ra không thuộc cảnh hiện tại, là khung đầu cảnh sau. Chọn cùng một quy tắc trên toàn phim.
 
@@ -34,15 +42,19 @@ Dùng khung đánh số từ 0, khoảng **[vào, ra)**. Khung ra không thuộc
 
 **Ví dụ số:** đoạn 105 BPM, phách 0 ở 1/7 giây. Phách 304 ở 173,857143 giây; tại 30 fps chọn khung 5.216 (173,866667 giây). Nếu cứ cộng 17 khung mỗi phách thì sẽ trôi khoảng 43 khung. Hãy khởi động động tác từ trước để đỉnh đến đúng khung đó.
 
-## 4. Chia nhạc thành các nhiệm vụ khác nhau
+## 5. Chia nhạc thành các nhiệm vụ khác nhau
 
 | Thành phần nghe | Điều khiển | Tránh |
 |---|---|---|
 | Cấu trúc cả câu | Thay môi trường, bố cục, tỉ lệ thế giới | Đổi cảnh vô cớ ở mỗi phách |
-| Trống trầm | Lực nén, tiếp đất hoặc đổi trọng tâm | Phóng to cả khung liên tục |
+| Kick (trống cái) | Chân chạm đất, vật nảy hoặc đổi trọng tâm | Phóng to cả khung liên tục |
+| Snare và phách chia | Bật nếp gấp, đổi hướng nét phụ, nhịp bước nhỏ | Cắt cảnh theo mọi tiếng gõ |
+| Dòng bass | Tạo sức kéo lúc nốt vào, giữ độ cong khi ngân, trả lực khi dứt | Dùng cùng một cú giật cho cả kick và bass |
 | Giai điệu và giọng | Hướng nhìn, quỹ đạo chính, nhịp chữ | Chữ tranh sự chú ý với giọng hát |
 | Dải cao | Lóe tại một cạnh, đuôi nét hoặc bụi nhỏ | Nhấp nháy toàn màn hình |
 | Khoảng nghỉ | Giảm nhiễu, dừng một đích chuyển động | Hiểu nhầm là khoảng trống phải lấp |
+
+**Nghe chỗ các lớp rời nhau.** Tìm một câu có kick đều nhưng bass vào sau, trượt nốt, kéo dài hoặc hụt đi. Gõ theo trống một lượt; nghe lại và ngân theo bass một lượt. Ghi riêng mốc vào, đổi và dứt của bass bên cạnh mốc kick, snare và phách chia nghe rõ. Đánh dấu chỗ chưa chắc; không tự điền nốt ở mỗi phách. Chọn lớp dẫn cho từng hành động. Nếu bass tắt mà cú nảy vẫn giữ nguyên, thử bỏ cú nảy và để vật mất sức căng. So hai cách ở 1× với bản phối đầy đủ.
 
 Có thể đo năng lượng theo cửa sổ 10–20 ms, lọc thành vài dải và làm mượt với thời gian tăng nhanh hơn thời gian rơi. Thử tăng 20–40 ms, hạ 80–180 ms rồi điều chỉnh bằng mắt. Giới hạn biên độ theo từng đoạn để tín hiệu nền không làm vật thể rung và đoạn to không chạm trần liên tục. Đây là tín hiệu phụ, không phải tách nhạc cụ. Cú biến đổi quan trọng do người dựng đặt mốc sau khi nghe.
 

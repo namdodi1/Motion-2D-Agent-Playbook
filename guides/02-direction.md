@@ -1,12 +1,21 @@
 # 02 · Đạo diễn hình và chuyển động
 
-**Đầu ra:** một quy ước thị giác, bốn khung chủ đạo, [phân cảnh có tư thế vào và ra](../templates/storyboard.md), một cảnh khó nhất để thử.
+**Đầu ra:** một lý do chọn cách kể, bốn khung chủ đạo, [phân cảnh có tư thế vào và ra](../templates/storyboard.md) và các đoạn cần thử.
 
-## Thiết kế sự biến đổi trước khi tô màu
+## Phép thử đổi bài
 
-Viết ba phương án cho cùng một tiếng nhạc; thử cho chúng mang ba nghĩa khác nhau. Một ô cửa có thể là lỗ khóa, một toa tàu nhìn từ trên, hoặc khoảng trắng trong một chữ. Chọn phương án mà khán giả có thể đoán lại khi xem lần hai. Loại bỏ phương án chỉ trông như đồ vật mới được thay vào.
+Sau khi [nghe và tìm hiểu bối cảnh](01-music.md), đặt 2–3 cách kể cạnh nhau trong [brief](../templates/brief.md). Với từng cách, nối **ý trong lời hoặc câu nhạc → động từ của chủ thể → điểm nhấn nghe được → hệ quả còn lại**. Giải thích vì sao động tác ấy cần chất liệu hoặc phong cách đã chọn. Nếu thay bằng bài cùng BPM mà không phải viết lại động tác nào, ý tưởng còn quá chung.
 
-Chọn một đặc điểm bất biến: một góc khuyết, nhịp ngắt đôi, quỹ đạo có vệt cong, một màu nhỏ. Giữ đặc điểm ấy qua các lần biến hình. Thay ít nhất một điều khác: kích thước, vật liệu, công dụng hoặc quan hệ với không gian. Sau mỗi cảnh, viết câu “Giờ người xem biết thêm …”. Hai câu liên tiếp giống nhau là dấu hiệu phải gộp hoặc viết lại.
+Ví dụ giả định: giọng hát quả quyết đã quên, nhưng câu bass cũ chen vào sau mỗi lần phủ nhận.
+
+- **Bỏ:** khói trôi trên phố để gợi buồn. Không có gì phản bác lời hát. Máy có thể bay qua bất kỳ con phố nào.
+- **Thử:** một bàn tay miết phẳng lá thư; đúng lúc bass trở lại, nếp gấp cũ dựng lên, kéo các dòng mực chạm nhau. Ở lần lặp sau, tay đã rời hình nhưng giấy tự gấp. Chọn hoạt hình giấy gấp vì chất liệu này lưu dấu động tác.
+
+## Tránh trình chiếu và lặp hình
+
+Khóa máy, tắt chữ giải thích, hạt và các lớp phản ứng tự động. Xem từ tư thế đón đến sau điểm chạm. **Chủ thể làm gì khiến trạng thái sau khác trước?** Nếu chỉ còn một hình đứng, dựng lại đường đi, biến dạng hoặc tương tác trước khi thêm hiệu ứng. Một khoảng đứng có chủ ý vẫn hợp lý nếu người xem thấy lực bị giữ lại rồi được giải phóng.
+
+Thử cho mô-típ một khoảng vắng: **gieo → vắng mặt nhưng để lại dấu → trở lại với vai trò khác**. Có thể giữ một góc khuyết hoặc nhịp ngắt đôi mà không giữ nguyên vật thể trên màn hình. Đặt hai đoạn điệp khúc cạnh nhau. Nếu chỉ thay nền, màu hoặc số hạt, gộp cảnh hoặc đổi người gây ra hành động. Dành biến đổi không thể đảo ngược cho cao trào.
 
 ## Sáu hồi theo chức năng, không chia đều thời gian
 
@@ -50,6 +59,7 @@ Ví dụ một vật bật khỏi bề mặt ở khung **F** của phim 30 fps. 
 
 - **Nối theo hình:** ghi tâm, bán kính, hướng và tốc độ của hình chung ở hai bên điểm nối. Dùng mặt nạ để đổi phần ruột khi viền còn trùng. So ba khung cuối và ba khung đầu.
 - **Nối theo hành động:** giữ hướng vận tốc qua cắt. Muốn đổi hướng, đặt một cú chạm, phản xạ hoặc khung trung tính làm nguyên nhân.
+- **Thử bỏ hiệu ứng:** nếu lướt qua một cánh cổng hay đường hầm chỉ để thay phông, thử cắt thẳng. Giữ cú máy khi nó tiết lộ một quan hệ mới; nếu không, dùng hành động của chủ thể để mở cảnh kế.
 - **Nối theo che khuất:** vật tiền cảnh đi qua mở cảnh mới từ cùng cạnh. Nếu xuất hiện khung phẳng ngoài ý muốn, kiểm thứ tự lớp và độ phủ khi tua thẳng tới mốc.
 - **Chữ:** mỗi lần một ý. Cho chữ có hành động riêng, chẳng hạn hai dòng khép lại thành cửa. Có khoảng đứng để đọc sau khi các ký tự vào đủ. Thử đọc thành tiếng ở tốc độ xem, không dừng hình. Kiểm dấu tiếng Việt khi nghiêng, cắt mặt nạ và thu nhỏ.
 - **Khi cảnh quá rối:** bỏ chuyển động camera trước, sau đó bỏ hạt, rồi giảm tương phản nền. Nếu vẫn không biết phải nhìn đâu, đặt lại bố cục, đừng bồi thêm hiệu ứng.

@@ -4,7 +4,7 @@
 
 **Đề bài:** 24 giây, ngang 1280×720, 30 fps, xem trên điện thoại. Một chiếc vé xe cũ muốn rời khỏi quyển sổ. Nó chạy qua cả thành phố rồi ta nhận ra thành phố chính là những dòng chữ trên vé. Cuối cùng lỗ bấm của vé trở thành một ô cửa còn sáng. Cảm xúc cần giữ: nhỏ bé nhưng tự do.
 
-**Âm giả định cho bài tập:** bản gõ nguyên tác, 120 BPM, 4/4, phách 0 ở 0 giây; 1.152.000 mẫu mỗi kênh tại 48 kHz. Khi làm thật phải có quyền và đo lại bản thu. Mỗi phách 15 khung, mỗi ô nhịp 60 khung. 12 ô nhịp bằng 720 khung.
+**Âm giả định cho bài tập:** bản gõ và bass nguyên tác, 120 BPM, 4/4, phách 0 ở 0 giây; 1.152.000 mẫu mỗi kênh tại 48 kHz. Khi làm thật phải có quyền và đo lại bản thu. Mỗi phách 15 khung, mỗi ô nhịp 60 khung. 12 ô nhịp bằng 720 khung.
 
 ## Bảng nhịp đã điền
 
@@ -25,9 +25,22 @@ Rà soát: 60 + 120 + 180 + 60 + 180 + 120 = **720**. Không có F720 trong tệ
 - Dấu hiệu giữ lại: một góc khuyết của vé và hạt sáng luôn nằm ở cạnh trái của lỗ. Đoạn tàu chạy, cửa sổ vẫn có góc khuyết ấy. Không cần viết chữ giải thích cú lộ.
 - Bốn khung: F22 nhìn rõ lỗ bấm; F252 có tàu và phố ở ba lớp; F450 nhận ra chữ in; F696 chỉ một đèn sáng. Ở cỡ 320×180, nếu F450 vẫn chỉ giống một sơ đồ đường tàu, tách khoảng âm và lộ góc khuyết sớm hơn.
 
+## Thử hai cách đặt lực
+
+Giả sử ở cuối C, kick rơi vào phách 1 và 3 của mỗi ô nhịp, còn nốt bass cuối vào giữa hai kick và ngân tới lúc phố dừng. Dựng hai bản **[10, 14) giây**, cùng bản âm và góc máy. Các mốc sau thuộc bảng trên, không tăng thời lượng. Bản A cố ý vi phạm mốc dừng để nghe và nhìn rõ lỗi.
+
+| Giây phim · khung | Âm giả định | Bản A: chỉ bám kick | Bản B: tách hai lực |
+|---|---|---|---|
+| 10 · F300 | Kick | Cả phố nảy | Bánh tàu chạm khe ray |
+| 10,5 · F315 | Bass vào giữa hai kick | Phố đã hạ, không còn lực | Đường ray võng xuống kéo theo hàng nhà |
+| 11 · F330 | Kick, bass còn ngân | Cả phố nảy lại | Bánh tàu gõ khe tiếp theo, đường ray vẫn cong |
+| 12 · F360 | Bass dứt, trống còn | Phố nảy thêm lần nữa, lấn vào khoảng nghỉ | Ray nhả lực, phố dừng; ánh sáng tiếp tục đi theo tiếng gõ |
+
+Cho người chưa biết cách chia lớp xem cả hai ở 1×, không nói trước bản nào được kỳ vọng tốt hơn. Hỏi lúc nào thấy phố mất sức kéo và vì sao. Nếu không phân biệt được, thử cho đường ray cong rõ hơn hoặc bớt lớp nhà chuyển động. Đây là giả thuyết để thử, chưa phải kết quả duyệt.
+
 ## Đoạn thử để bác hoặc duyệt
 
-Chọn **[12, 16) giây**: F360–479, 120 khung. Mốc cục bộ 0 ứng với F360 của phim. Cú nhấn F420 phải nằm ở khung **60** của đoạn thử.
+Tiếp theo, thử điểm đổi thang nhìn ở **[12, 16) giây**: F360–479, 120 khung. Mốc cục bộ 0 ứng với F360 của phim. Cú nhấn F420 phải nằm ở khung **60** của đoạn thử.
 
 | Khung phim | Tư thế và quyết định |
 |---:|---|

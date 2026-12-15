@@ -8,7 +8,7 @@ Sao chép vào nơi sản xuất riêng. Chỗ trống chưa ảnh hưởng quy�
 | Phạm vi | Chỉ đề cương / khung hình / đoạn thử / phim hoàn chỉnh |
 | Người xem và hoàn cảnh | [Xem ở đâu? Có tiếng? Ngang/dọc? Có lớp giao diện che hình?] |
 | Điều muốn khán giả cảm thấy và nhớ | […] |
-| Một câu chuyện | [A biến thành B vì C; cuối cùng khán giả hiểu D] |
+| Một câu chuyện sau khi nghe nhạc (hoặc theo đề đã chốt) | [A biến thành B vì C; cuối cùng khán giả hiểu D] |
 | Chi tiết gieo ở đầu và cách đáp ở cuối | […] |
 | Chủ thể và đặc điểm bất biến | […] |
 | Hai điều tuyệt đối tránh | […] |
@@ -25,6 +25,17 @@ Sao chép vào nơi sản xuất riêng. Chỗ trống chưa ảnh hưởng quy�
 | Nhạc | […] | [Đồng bộ? Chỉnh sửa? Kênh phát?] | […] | […] |
 | Phông, âm hiệu, hình ngoài | […] | […] | […] | […] |
 
-**Quyết định:** Điều đã khóa […]. Điều chưa khóa […]. Việc vẫn tiếp tục được […]. Bước cần người dùng quyết định, nếu có […].
+## Trước khi chốt ý tưởng
+
+- [Bối cảnh](../guides/01-music.md): tác phẩm gốc và nguồn […]. Bản phối, lời, giọng, điểm khác biệt và nguồn […]. Hình tượng chỉ xuất hiện trong một cách diễn giải về sau […].
+- Điều nghe được ở hai câu khác nhau […]. Cách mình hiểu […]. Điểm chưa chắc […].
+- Nếu được tự chọn, dùng [phép thử đổi bài](../guides/02-direction.md). Với phim câm, dùng nhịp hành động của đề.
+
+| Phương án | Ý của câu và mốc âm | Chủ thể làm gì, để lại gì? | Vì sao chọn chất liệu này? | Đổi bài cùng nhịp thì chi tiết nào mất nghĩa? |
+|---|---|---|---|---|
+| A | […] | […] | […] | […] |
+| B | […] | […] | […] | […] |
+
+**Quyết định:** Chọn […]. Lý do loại phương án còn lại […]. Điều đã khóa […]. Điều chưa khóa […]. Việc vẫn tiếp tục được […]. Bước cần người dùng quyết định, nếu có […].
 
 **Tiếp theo:** [Bảng nhịp](cue-sheet.md).

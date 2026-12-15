@@ -17,6 +17,16 @@
 
 Mỗi hàng: dài = ra − vào. Khung chạm nằm trong khoảng của cảnh; nếu nằm đúng biên ra, giao nó cho cảnh mới. Chuyển chồng lớp được mô tả riêng, không cộng thêm khung.
 
+## Tách lớp ở những điểm khó
+
+Dùng **giây phim**, ghi rõ khoảng kéo dài. Chỉ thêm hàng cho câu cần phân biệt các lớp. Đây là ghi chú theo ID ở bảng trên, không cộng thêm khung. Ghi “vắng” nếu nghe thấy lớp đó ngừng, “chưa rõ” nếu không chắc.
+
+| ID / ý câu | Kick, snare, phách chia | Bass: vào, ngân, đổi, dứt | Lớp dẫn → động tác và khung chạm | Nghe lại ở 1×: còn hụt ở đâu? |
+|---|---|---|---|---|
+| […] | […] | […] | […] | […] |
+
+## Rà trước khi dựng
+
 - [ ] Đếm đúng N khung, không trống, không lặp. Hàng đầu vào 0; hàng cuối ra N.
 - [ ] Nghe lại đầu, giữa, cuối và hai bên từng chỗ đổi tempo.
 - [ ] Ghi rõ điểm rơi, đoạn nghỉ, lớp âm mới và chi tiết hình sẽ đổi theo.
