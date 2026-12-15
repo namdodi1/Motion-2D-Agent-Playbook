@@ -1,0 +1,49 @@
+# Mẫu 03 · Phân cảnh và chuyển giao
+
+## Ngôn ngữ chung
+
+- Chủ thể, dấu hiệu nhận dạng không đổi, hành trình: […]
+- Nền, tối, màu A/B, điểm nhấn theo vai trò và mã màu: […]
+- Vật liệu, nét nhỏ nhất sau khi xuất, khoảng an toàn chữ: […]
+- Điều gì do trống, giai điệu, dải cao và im lặng điều khiển: […]
+- Một điều không được lạm dụng: […]
+
+| Hồi | Mốc theo bảng nhịp | Khán giả còn thiếu thông tin gì? | Sự kiện thay đổi điều đó | Điểm bám mắt khi nối |
+|---|---|---|---|---|
+| 1 · Gieo | […] | […] | […] | […] |
+| 2 · Đáp | […] | […] | […] | […] |
+| 3 · Mở | […] | […] | […] | […] |
+| 4 · Nén | […] | […] | […] | […] |
+| 5 · Phá | […] | […] | […] | […] |
+| 6 · Trả | […] | […] | […] | […] |
+
+## Thẻ cho từng cảnh · nhân bản theo ID
+
+**Cảnh […] · khung […, …) · người giữ […].** Mục đích: […]. Nếu bỏ cảnh này, khán giả sẽ mất […].
+
+| Trạng thái | Khung | Tâm chủ thể (x/W, y/H), cỡ, góc, vận tốc | Cảnh sau/trước, mặt nạ, thứ tự lớp | Âm hoặc khoảng lặng |
+|---|---:|---|---|---|
+| Vào | […] | […] | […] | […] |
+| Chuẩn bị | […] | […] | […] | […] |
+| Chạm | […] | […] | […] | […] |
+| Dư âm | […] | […] | […] | […] |
+| Khung cuối còn thuộc cảnh | […] | […] | […] | […] |
+
+- Người xem nhìn đâu trước? Điều gì đổi nếu tắt tiếng? […]
+- Camera, lớp gần, lớp xa; phần nào cố định làm mốc? […]
+- Chữ nguyên văn, thời gian sau khi hiện đủ dấu, kiểm ở cỡ nhỏ: […]
+- Bên nào sở hữu chuyển cảnh? Điều gì phải giống cảnh kế? […]
+- Nhược điểm quan sát được, sửa cụ thể và cách kiểm lại: […]
+
+## Cửa duyệt
+
+| Khung cần xem | Mốc | Điểm phải hiểu khi thu nhỏ | Đạt / sửa gì |
+|---|---|---|---|
+| Mở | […] | […] | […] |
+| Chiều sâu | […] | […] | […] |
+| Cao trào | […] | […] | […] |
+| Kết | […] | […] | […] |
+
+Đoạn thử khó nhất: từ […] đến […] giây. Nguyên nhân chọn […]. So ở tốc độ thường, không tiếng và từng khung […]. Quyết định: [làm tiếp / sửa và thử lại].
+
+[Đạo diễn chuyển động](../guides/02-direction.md) · [Dựng thử](../guides/03-production.md)
