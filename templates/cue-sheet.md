@@ -25,6 +25,12 @@ Dùng **giây phim**, ghi rõ khoảng kéo dài. Chỉ thêm hàng cho câu c�
 |---|---|---|---|---|
 | […] | […] | […] | […] | […] |
 
+## Mối nối khó · ghi sau khi xem 1×
+
+| Mốc cắt & đoạn xem hai bên | Điểm bám mắt trước → sau | Hướng/vận tốc, động cơ hình/âm hoặc im lặng | So với cắt thẳng: mất gì? | Bản thử lại và kết quả |
+|---|---|---|---|---|
+| […] | […] | […] | […] | […] |
+
 ## Rà trước khi dựng
 
 - [ ] Đếm đúng N khung, không trống, không lặp. Hàng đầu vào 0; hàng cuối ra N.

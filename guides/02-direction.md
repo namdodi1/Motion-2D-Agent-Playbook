@@ -15,6 +15,8 @@ Ví dụ giả định: giọng hát quả quyết đã quên, nhưng câu bass 
 
 Khóa máy, tắt chữ giải thích, hạt và các lớp phản ứng tự động. Xem từ tư thế đón đến sau điểm chạm. **Chủ thể làm gì khiến trạng thái sau khác trước?** Nếu chỉ còn một hình đứng, dựng lại đường đi, biến dạng hoặc tương tác trước khi thêm hiệu ứng. Một khoảng đứng có chủ ý vẫn hợp lý nếu người xem thấy lực bị giữ lại rồi được giải phóng.
 
+Zoom, pan, fade hay đổi màu toàn khung không phải hành động của chủ thể. Ở cỡ điện thoại (mô phỏng cũng được, ghi rõ), thử cả bản khóa camera và bản có camera: người xem có đọc được dáng, hướng và hệ quả mà không cần giải thích không? Rà `số shot chỉ do camera/hiệu ứng tạo cảm giác động / tổng số shot`, đánh dấu mốc và lý do. Ghi riêng khoảng đứng có chủ ý. Tỷ lệ là tín hiệu tìm cảnh lặp, không phải chỉ tiêu: không cắt nhỏ shot hay nhét thêm chuyển động vô nghĩa để làm đẹp số. Một cú máy tiết lộ điều mới vẫn có chỗ nếu người duyệt gọi tên được điều đó.
+
 Thử cho mô-típ một khoảng vắng: **gieo → vắng mặt nhưng để lại dấu → trở lại với vai trò khác**. Có thể giữ một góc khuyết hoặc nhịp ngắt đôi mà không giữ nguyên vật thể trên màn hình. Đặt hai đoạn điệp khúc cạnh nhau. Nếu chỉ thay nền, màu hoặc số hạt, gộp cảnh hoặc đổi người gây ra hành động. Dành biến đổi không thể đảo ngược cho cao trào.
 
 ## Sáu hồi theo chức năng, không chia đều thời gian
@@ -55,7 +57,11 @@ Ví dụ một vật bật khỏi bề mặt ở khung **F** của phim 30 fps. 
 
 Đổi các khoảng trên theo thời gian thực khi thay fps. Kính cứng không co như cao su: nén **khoảng cách** hoặc thay góc nhìn thay vì bóp vật liệu. Đặt tư thế quan trọng trước, rồi nhìn khoảng cách từng vị trí liên tiếp. Khoảng cách đều làm chuyển động trượt; đổi tốc có mục đích cho thấy lực.
 
+Ở bản xuất, xem 1× trước: lấy đà có đọc được, điểm chạm có sức nặng, lực có truyền sang chi tiết phụ, và vật có trượt khi đáng lẽ đã bám không? Rà chỗ nhảy tư thế, gãy cung hoặc bật vận tốc ngoài ý muốn ngay cả khi có easing. Sau khi thấy lỗi ở tốc độ thật mới dùng frame để tìm nguyên nhân. Giữ giật/cắt mạnh nếu nó biểu đạt một cú lực rõ, không làm mượt máy móc.
+
 ## Nối cảnh và dùng chữ
+
+Phát dư đà của cảnh trước và phần ổn định của cảnh sau liền nhau ở 1×, không chỉ soi vài khung sát biên. Ghi mắt bám vào đâu trước và sau, hướng/quán tính có cố ý tiếp tục hay đứt, yếu tố nào của hình hoặc âm kéo người xem sang cảnh mới. Thử cắt thẳng cùng mốc làm đối chứng; bỏ zoom hoặc hiệu ứng mẫu nếu chỉ che điểm nối yếu.
 
 - **Nối theo hình:** ghi tâm, bán kính, hướng và tốc độ của hình chung ở hai bên điểm nối. Dùng mặt nạ để đổi phần ruột khi viền còn trùng. So ba khung cuối và ba khung đầu.
 - **Nối theo hành động:** giữ hướng vận tốc qua cắt. Muốn đổi hướng, đặt một cú chạm, phản xạ hoặc khung trung tính làm nguyên nhân.

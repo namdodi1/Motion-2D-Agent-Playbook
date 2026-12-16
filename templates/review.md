@@ -26,7 +26,9 @@ Ghi riêng mỗi lượt, kể cả bản thử. Chọn một cách kiểm: **h�
 
 - [ ] Giải mã hết; số khung và thời lượng đúng theo [bảng nhịp](cue-sheet.md).
 - [ ] Phát bản giao từ đầu tới cuối ở 1× với tiếng nếu có; so các cảnh tối, cao trào, cắt nhanh, chữ và đoạn kết.
-- [ ] Kiểm vị trí chủ thể và cỡ nét sau khi thu nhỏ. Thiết bị thật hay mô phỏng: […].
+- [ ] Xem bản khóa camera ở cỡ điện thoại: dáng, hành động và hệ quả vẫn đọc được. Thiết bị thật hay mô phỏng: […]. Shot chỉ có camera/hiệu ứng: […] / […] (mốc, lý do hoặc cách sửa: […]). Khoảng đứng cố ý: […].
+- [ ] Xem 1×: ghi mốc lấy đà, tiếp xúc, lực và chuyển động theo sau; không có nhảy tư thế, gãy vận tốc hoặc trượt ngoài ý muốn.
+- [ ] Xem liền hai bên các mối nối: mắt bám đúng chỗ, hướng/quán tính có lý do; hình/âm dẫn sang cảnh mới. Đã thử bỏ zoom/hiệu ứng nếu nối gượng.
 - [ ] Nghe bản cuối; đo đồng bộ đầu, giữa, cuối và những cú chạm. Phim chủ ý câm thì ghi rõ.
 - [ ] Soát các điểm nghi mất khung, phẳng, đứng, chớp sáng, đỏ bão hòa; nêu cách xử lý.
 - [ ] Credit đúng bản, đủ điều kiện, đọc được. Không lộ dữ liệu cá nhân hoặc vật liệu không được gửi.
@@ -36,6 +38,10 @@ Ghi riêng mỗi lượt, kể cả bản thử. Chọn một cách kiểm: **h�
 | Mốc / khung | Quan sát cụ thể | Có chặn giao? | Việc sửa hoặc lý do chấp nhận | Bản thử lại · kết quả cùng mốc |
 |---|---|---|---|---|
 | […] | […] | […] | […] | […] |
+
+**Cửa phát hình + tiếng đồng thời 1×:** [Đạt / Cần sửa / CHƯA KIỂM (NOT TESTED) / không áp dụng vì phim chủ ý câm]. Người duyệt, phiên bản, khoảng mở/giữa/cao trào, đoạn đối lập và nối đã xem: […]. Đo PCM/chuỗi ảnh không thay mục này. Nếu chưa kiểm, không gọi là master đã duyệt.
+
+**Nếu làm lại sau khi bị chê:** mẫu đại diện […]; phản hồi rõ của người giao đề […] · [cho phép dựng dài / sửa lại / chưa có phản hồi]. Im lặng không phải duyệt.
 
 **Kỹ thuật:** [Đạt / Lỗi / Chưa kiểm]. **Hình và nhịp khi xem:** [Đạt / Cần sửa / Chưa đủ bằng chứng].
 

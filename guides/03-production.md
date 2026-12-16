@@ -38,7 +38,7 @@ Với phim toàn bài, chọn **ba phép thử** trước khi dựng hàng loạ
 | Câu hát dày hoặc điệp khúc trở lại | Thấy vật chịu lực theo bass dù trống vẫn đều; mô-típ cũ đã đổi vai trò. |
 | Điểm chuyển khó nhất | Lực từ cảnh trước đi qua điểm chạm và để lại hệ quả ở cảnh sau. |
 
-Chọn hai đoạn có lời đủ dài để nghe trọn câu và thấy chuyển động trước, sau điểm rơi. Nếu không đủ lời, chọn hai câu nhạc tương phản. Với đoạn ngắn, có thể thử ngay toàn đoạn. Phép thử kỹ thuật 3–5 giây quanh mối nối không thay cho nghe cả câu.
+Gói đoạn thử phải đại diện phần mở, phần giữa, cao trào và ít nhất một điểm nối khó; không dùng một clip bắt mắt để suy ra cả bài. Có thể dùng vài clip ngắn thay vì dựng nguyên phim. Chọn hai đoạn có lời đủ dài để nghe trọn câu và thấy chuyển động trước, sau điểm rơi. Nếu không đủ lời, chọn hai câu nhạc tương phản. Với đoạn ngắn, có thể thử ngay toàn đoạn. Phép thử kỹ thuật 3–5 giây quanh mối nối không thay cho nghe cả câu.
 
 Từ thư mục chứa `stage/`, giả sử điểm biến đổi ở giây 12 và thư mục xuất đã có. Đổi các mốc theo bảng nhịp thật. Dùng các tên tệp mới sau mỗi vòng.
 
@@ -50,7 +50,7 @@ npx --no-install hyperframes render ./stage -o pilot-v01.mp4 --start=10 --end=14
 1. Kiểm tệp thử thực sự dài 4 giây, có 120 khung và đúng đoạn nhạc. Kiểm giây thứ hai của mẫu so với giây 12 bản gốc, không so với giây thứ hai bản gốc.
 2. Xem ở tốc độ thường, tốc độ nửa, không tiếng, rồi soi từng khung quanh cú đổi. Tâm hình có nhảy? Có khung rỗng? Điểm chạm đến **đúng nốt** hay chỉ bắt đầu nhúc nhích khi nốt đã qua?
 3. Theo [cách duyệt không tiết lộ kịch bản](04-delivery.md), đưa các mẫu có âm cho người duyệt trước khi nói mình muốn họ thấy gì. Ghi mốc vướng, không gợi sẵn đáp án. Kiểm thêm cảnh tối, cảnh đông, chữ dài nhất và credit.
-4. Sửa lỗi gốc rồi thử lại đúng khoảng đó. Lưu đoạn đã duyệt cùng thời gian, phiên bản và tham số. Chỉ sau khi đạt mới xuất dài.
+4. Sửa lỗi gốc rồi thử lại đúng khoảng đó. Lưu đoạn đã duyệt cùng thời gian, phiên bản và tham số. Chỉ sau khi nghiệm thu phần hình + tiếng đồng thời ở 1× mới xuất dài. Nếu bản trước đã bị chê, phải có phản hồi rõ trên mẫu đại diện cho phép đi tiếp; không có phản hồi thì giữ trạng thái chờ, làm phần dễ sửa và chưa render cả bài.
 
 ## Đo tốc độ trên cùng một việc
 

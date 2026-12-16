@@ -46,7 +46,9 @@ Sau khi ghi câu trả lời mới mở bảng nhịp, nghe lại rồi soi khun
 | Bám đều kick nhưng hụt bass | Cho khối chính chịu lực trong cả nốt ngân, nhả khi bass dứt; để cú gõ cho chi tiết phụ. | Đối chiếu một chỗ bass vắng và một chỗ bass vào lệch trống. |
 | Chỉ nhớ cú bay hoặc một biểu tượng | Cắt thử hiệu ứng, cho chủ thể tự làm thay đổi không gian; bỏ lần lặp không có hệ quả. | Xem không tiếng rồi xem lại có tiếng. Người mới có kể được hành động và kết quả không? |
 
-Ghi phiên bản, mốc, cách xem và phần bỏ sót vào [phiếu kiểm](../templates/review.md). Xem chuỗi ảnh và nghe riêng **không phải** phát đồng thời. Nếu chỉ mở được một phần, giới hạn kết luận trong phần đó. Ghi rõ tự kiểm hay người đã biết kịch bản kiểm. Không phát được thì để mục đó là “chưa kiểm”. Giải mã đủ và tương quan âm tốt không bảo đảm hình hợp bài.
+Ghi phiên bản, mốc, cách xem và phần bỏ sót vào [phiếu kiểm](../templates/review.md). Xem chuỗi ảnh và nghe riêng **không phải** phát đồng thời. Nếu chỉ mở được một phần, giới hạn kết luận trong phần đó. Ghi rõ tự kiểm hay người đã biết kịch bản kiểm. Không phát được thì để mục đó là “chưa kiểm”. Giải mã đủ, waveform giống nhau và lệch PCM 0 ms chỉ cho biết tín hiệu nằm đúng thời điểm; chúng không xác nhận lực, pha hoặc câu hình hợp bài.
+
+**Cửa kiểm bắt buộc với phim có âm:** ít nhất một người duyệt xác nhận đã thực sự thấy hình và nghe tiếng đồng thời ở 1×. Kiểm các câu nhạc đối lập, mối nối có đủ hai đầu và bản giao cuối. Ghi tệp/phiên bản, dải giây đã xem, điều nghe được, điều hình làm không hợp và lần thử lại. Nếu công cụ bỏ âm, chỉ đọc chuỗi ảnh, chạy trình phát không có người xem hoặc chỉ đo PCM: ghi **CHƯA KIỂM (NOT TESTED)** cho mục đồng thời, gửi đoạn thử cho người có thể phát thật nếu được phép; không ký duyệt master. Phim chủ ý câm không có cửa đồng bộ âm, nhưng vẫn cần xem chuyển động 1×.
 
 ## Kiểm hình và chớp sáng
 
