@@ -18,6 +18,15 @@
 | 5 · Phá | […] | […] | […] | […] |
 | 6 · Trả | […] | […] | […] | […] |
 
+## Nếu dùng nhiều dòng chuyển động
+
+| Dòng / câu nhạc cụ thể | Động từ, nét và quỹ đạo (không dùng màu để phân biệt) | Chuẩn bị, mốc gặp/đổi vai | Dấu nào còn sau đó, điểm bám nào đi qua cú nối? |
+|---|---|---|---|
+| […] | […] | […] | […] |
+| […] | […] | […] | […] |
+
+**Đối chứng cùng đoạn:** [đảo vai / tắt một dòng / dùng chỉ một vai]. Khi xem không màu, người duyệt phân biệt dòng bằng […]. Khi xem nghe đồng thời 1×, đoạn nào nghe-thấy bè giữ lực dù lớp khác vẫn gõ? […]. Nếu chỉ có một dòng, ghi nó đổi động từ thế nào giữa hai câu.
+
 ## Thẻ cho từng cảnh · nhân bản theo ID
 
 **Cảnh […] · khung […, …) · người giữ […].** Mục đích: […]. Nếu bỏ cảnh này, khán giả sẽ mất […].

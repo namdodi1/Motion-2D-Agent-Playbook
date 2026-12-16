@@ -19,6 +19,17 @@ Zoom, pan, fade hay đổi màu toàn khung không phải hành động của ch
 
 Thử cho mô-típ một khoảng vắng: **gieo → vắng mặt nhưng để lại dấu → trở lại với vai trò khác**. Có thể giữ một góc khuyết hoặc nhịp ngắt đôi mà không giữ nguyên vật thể trên màn hình. Đặt hai đoạn điệp khúc cạnh nhau. Nếu chỉ thay nền, màu hoặc số hạt, gộp cảnh hoặc đổi người gây ra hành động. Dành biến đổi không thể đảo ngược cho cao trào.
 
+## Cho mỗi bè một cách chuyển động
+
+Nếu bản nhạc thực sự có hai vai trò cùng tồn tại, thử cho chúng hai **động từ** khác nhau: bè nhấn ngắn có thể chạm và đổi hướng; bè ngân dài có thể kéo và giữ lực. Lập bản đồ theo những câu cụ thể, không nối mọi thuộc tính vào chung một waveform. Không gắn cứng “cao phải nhanh, trầm phải chậm”: nghe xem hai lớp có thực sự hành xử như vậy không. Nếu chỉ có một giọng dẫn, để cùng một vật tích lực rồi đổi vai khi nhạc sang câu mới; không cần nhân đôi vật thể.
+
+- **Phân biệt trước khi gặp:** chọn ít nhất hai dấu hiệu ngoài màu, ví dụ đường nét gọn so với khối dài, khoảng cách giữa các lần xuất hiện, quỹ đạo gãy so với cung liền. Thử ở cỡ nhỏ, tắt màu và hỏi người chưa đọc kịch bản chỉ đường đi của từng bên.
+- **Chuẩn bị → gặp → để lại dấu:** cho thấy đường hai vật sắp giao nhau trước điểm rơi, chọn một chỗ chạm nhìn thấy được, rồi giữ lại một dấu của từng bên trong trạng thái mới. Có thể chọn đáp, nhường hoặc tách thay vì nhập. Nếu bê nguyên bố cục qua cú nhấn chỉ bằng flash, chưa có biến đổi.
+- **Giữ sợi nối qua đổi cảnh:** theo một đầu nét, đường biên hoặc điểm chạm đang chuyển động; ghi hướng chiếu trên màn hình trước và sau. Nếu đảo hướng, phải thấy động tác đổi hướng. Cú đổi thang nhìn đáng giữ khi làm lộ một quan hệ mới, chẳng hạn chi tiết nhìn như đường chân trời hóa ra là một mép gấp.
+- **Thử đảo vai:** giữ nguyên đoạn nhạc, cho mỗi lớp mang động từ của lớp kia. Nhờ người xem ở 1× chỉ mốc bản nào cho thấy sự khác nhau giữa gõ, ngân và ngắt. Nếu hai bản thấy như nhau, quay lại nhạc và diễn hoạt, đừng thêm màu.
+
+Xem [mốc quan sát từ một phim đã dựng](../examples/production-notes.md) để học cơ chế, không dùng lại hình tượng, bố cục hay nhạc.
+
 ## Sáu hồi theo chức năng, không chia đều thời gian
 
 | Hồi | Việc phải xảy ra | Câu hỏi để duyệt |

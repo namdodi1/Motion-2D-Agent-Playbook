@@ -28,4 +28,4 @@ Nếu chỉ có một ý tưởng, hãy bắt đầu bằng **một câu hỏi t
 
 Ở *Chung nhịp*, cảnh mặt hồ đẹp chưa phải điểm nhấn. Cú máy lùi cho thấy **cả mặt hồ nằm bên trong một chiếc đèn**. Trước và sau cú lùi, người xem vẫn bám được đúng một điểm sáng. Lần cao trào sau, hai chuyển động riêng nhập làm một hình mới. Cuối phim, bố cục trở về điểm xuất phát.
 
-Ba thủ pháp có thể mang sang phim khác: giữ một điểm để mắt bám, đổi thang nhìn để lộ nghĩa mới, để đoạn kết trả lời một chi tiết đã gieo từ đầu. [Các mốc thực tế và giới hạn của phép thử](examples/production-notes.md) giúp đặt chuẩn; không phải công thức áp cho mọi nhạc phẩm.
+Bài học không phải là cứ làm hai nhân vật: cho các bè khác nhau những cách chuyển động đọc được ngay cả khi bỏ màu, cho chúng chuẩn bị rồi để lại dấu sau điểm gặp, và dùng một điểm bám để nối qua cú đổi thang nhìn. [Các mốc thực tế và giới hạn của phép thử](examples/production-notes.md) giúp đặt chuẩn; không phải công thức áp cho mọi nhạc phẩm.
